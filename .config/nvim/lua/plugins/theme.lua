@@ -1,0 +1,10 @@
+vim.pack.add({
+	"https://github.com/folke/tokyonight.nvim.git",
+	"https://github.com/joshdick/onedark.vim.git",
+	"https://github.com/catppuccin/nvim.git",
+	"https://github.com/ellisonleao/gruvbox.nvim.git",
+	"https://github.com/rebelot/kanagawa.nvim.git",
+	"https://github.com/scottmckendry/cyberdream.nvim.git",
+	"https://github.com/shaunsingh/moonlight.nvim.git",
+	"https://github.com/ray-x/aurora.git",
+})
