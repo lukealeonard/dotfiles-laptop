@@ -10,5 +10,5 @@ vim.api.nvim_create_autocmd('FileType', {
 
 
 require("nvim-surround").setup()
-
 require("nvim-tree").setup()
+require("colorizer").setup()

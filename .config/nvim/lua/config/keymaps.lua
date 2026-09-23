@@ -1,7 +1,0 @@
--- neovim --
-
-
-
-
--- nvim-tree --
-
